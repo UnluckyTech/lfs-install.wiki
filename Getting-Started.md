@@ -25,6 +25,5 @@ When you run the script this menu will appear...
 3. Building the LFS System
 4. Documentation
 5. Exit
-
 ```
 Each option is another step of the installation process and starts from the top. You would begin with "Preparing for the build" which will allow you to ensure your system is ready to install LFS. You may skip the steps depending on how far you are into installing LFS but do understand the script is built to followup from the previously executed step.
