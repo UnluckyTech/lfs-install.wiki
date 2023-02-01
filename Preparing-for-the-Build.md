@@ -64,8 +64,9 @@ echo "liveuser pass: root"
 ```
 Prompt's for user to enter root after all configuration is completed
 ```
-        if [ "$EUID" -ne 0 ]
-            then echo "Please run as root"
+if [ "$EUID" -ne 0 ]
+   then echo "Please run as root"
             
-        fi
+fi
 ```
+# Enter Root
