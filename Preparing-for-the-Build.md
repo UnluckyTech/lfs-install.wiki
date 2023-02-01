@@ -44,7 +44,17 @@ Will then install rxvt-unicode to the system. My terminal is rxvt-unicode so I n
 ```
 echo 'y' | sudo pacman -S rxvt-unicode
 ```
-Will then enable ssh so that I may access the system from another device.
+Will then enable ssh to access the system from another device.
 ```
 sudo systemctl start sshd
+```
+The script will print out the IP address you would use to connect via ssh
+```
+ip= ifconfig | grep "inet "|awk '{print $2}'
+echo "$ip"
+```
+Would then display a template on how you would connect to the system and the credentials needed to get access.
+```
+echo "ssh -p 2222 liveuser@ip"
+echo "liveuser pass: root"
 ```
