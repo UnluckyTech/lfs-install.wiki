@@ -1,6 +1,6 @@
 # Contents
 
-- [Prep Script](#prep script)
+- [Prep Script](#prepscript)
 - [Configure VM](#configure)
 - [Enter Root](#root)
 - [Check Prerequisites](#prereq)
