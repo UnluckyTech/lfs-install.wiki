@@ -7,7 +7,8 @@
 - [Partition Drive](#partition)
 - [Mount Partitions](#mount)
 
-`*********************************
+```
+*********************************
 ******** LFS  Prep Script *******
 *********************************
 
@@ -17,4 +18,4 @@
 4. Partition Drive
 5. Mount Partitions
 6. Return to Installer
-`
+```
