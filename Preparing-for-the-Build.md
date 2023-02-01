@@ -33,6 +33,10 @@ echo "You can now SSH. Here are your local IPs"
 echo "$ip"
 echo "ssh -p 2222 liveuser@ip"
 echo "liveuser pass: root"
+        if [ "$EUID" -ne 0 ]
+            then echo "Please run as root"
+            
+        fi
 ```
 
 The script starts by ensuring the package manager is up to date.
@@ -48,13 +52,20 @@ Will then enable ssh to access the system from another device.
 ```
 sudo systemctl start sshd
 ```
-The script will print out the IP address you would use to connect via ssh
+Print's out the IP address needed to connect via ssh
 ```
 ip= ifconfig | grep "inet "|awk '{print $2}'
 echo "$ip"
 ```
-Would then display a template on how you would connect to the system and the credentials needed to get access.
+Display's a template on how to connect to the system and the credentials needed to get access.
 ```
 echo "ssh -p 2222 liveuser@ip"
 echo "liveuser pass: root"
+```
+Prompt's for user to enter root after all configuration is completed
+```
+        if [ "$EUID" -ne 0 ]
+            then echo "Please run as root"
+            
+        fi
 ```
