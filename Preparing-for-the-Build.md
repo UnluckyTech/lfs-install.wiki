@@ -22,7 +22,7 @@ The prep script is made to configure the specified system to ensure it will have
 6. Return to Installer
 ```
 
-#Configure VM
+# Configure VM
 Here is everything that is written within the first option...
 ```
 sudo pacman -Syy
