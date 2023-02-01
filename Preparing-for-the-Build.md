@@ -39,8 +39,12 @@ The script starts by ensuring the package manager is up to date.
 ```
 sudo pacman -Syy
 ```
-Will then install rxvt-unicode to the system.
+Will then install rxvt-unicode to the system. My terminal is rxvt-unicode so I need such if I was to ssh into the system I am building LFS on.
 
 ```
 echo 'y' | sudo pacman -S rxvt-unicode
+```
+Will then enable ssh so that I may access the system from another device.
+```
+sudo systemctl start sshd
 ```
