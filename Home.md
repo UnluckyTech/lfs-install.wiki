@@ -20,6 +20,7 @@ chmod +x ./main.sh
 - [Building the LFS System](#buildlfs)
 - [Documentation](#docs)
 
+# Main
 
 ```
 
