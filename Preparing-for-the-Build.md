@@ -99,24 +99,25 @@ The script will call another script to then check if the system has all the need
 # Partition Drive
 Here is everything written within the 4th option...
 ```
-        fdisk -l
-        echo "What drive are we working with?"
-        read device
-        echo "Are you sure you want to format $device ? [y/n]"
-        read erase
-        if [[ $erase == "y" ]]; then
-        echo "This will take a minute depending on size."
-        shred -n 5 -vz $device
-        mkfs.ext4 "$device"
-        echo "Will now partition the drive"
-        ( echo 'n' ; echo 'p' ; echo '1' ; echo '2048' ; echo '+1G' ; echo 't' ; echo '82' ; echo 'w' ) | fdisk "$device"
-        ( echo 'n' ; echo 'p' ; echo '2' ; echo ' ' ; echo ' ' ; echo 'y' ; echo 'w' ) | fdisk "$device"
-        mkfs -v -t ext4 ${device}2
-        mkswap ${device}1
-        fdisk -l
-        echo "for drive $device you should see 2 partitions "
-        sleep 3
-        elif [[ $erase == "n" ]]; then
-        echo "Returning to Menu"
-        fi
+fdisk -l
+echo "What drive are we working with?"
+read device
+echo "Are you sure you want to format $device ? [y/n]"
+read erase
+if [[ $erase == "y" ]]; then
+echo "This will take a minute depending on size."
+shred -n 5 -vz $device
+mkfs.ext4 "$device"
+echo "Will now partition the drive"
+( echo 'n' ; echo 'p' ; echo '1' ; echo '2048' ; echo '+1G' ; echo 't' ; echo '82' ; echo 'w' ) | fdisk "$device"
+( echo 'n' ; echo 'p' ; echo '2' ; echo ' ' ; echo ' ' ; echo 'y' ; echo 'w' ) | fdisk "$device"
+mkfs -v -t ext4 ${device}2
+mkswap ${device}1
+fdisk -l
+echo "for drive $device you should see 2 partitions "
+sleep 3
+elif [[ $erase == "n" ]]; then
+echo "Returning to Menu"
+fi
 ```
+
