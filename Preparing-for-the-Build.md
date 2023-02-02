@@ -1,11 +1,11 @@
 # Contents
 
 - [Prep Script](#prep-script)
-- [Configure VM](#configure)
-- [Enter Root](#root)
-- [Check Prerequisites](#prereq)
-- [Partition Drive](#partition)
-- [Mount Partitions](#mount)
+- [Configure VM](#configure-vm)
+- [Enter Root](#enter-root)
+- [Check Prerequisites](#check-prerequisites)
+- [Partition Drive](#partition-drive)
+- [Mount Partitions](#mount-partition)
 
 # Prep Script
 The prep script is made to configure the specified system to ensure it will have everything needed to build Linux From Scratch.
