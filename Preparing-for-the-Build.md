@@ -31,8 +31,8 @@ sudo systemctl start sshd
 ip= ifconfig | grep "inet "|awk '{print $2}'
 echo "You can now SSH. Here are your local IPs"
 echo "$ip"
-echo "ssh -p 2222 liveuser@ip"
-echo "liveuser pass: root"
+echo "ssh -p 2222 ${USER}@ip"
+echo "${USER} pass: root"
         if [ "$EUID" -ne 0 ]
             then echo "Please run as root"
             
@@ -60,7 +60,7 @@ echo "$ip"
 Display's a template on how to connect to the system and the credentials needed to get access.
 ```
 echo "ssh -p 2222 liveuser@ip"
-echo "liveuser pass: root"
+echo "${USER} pass: root"
 ```
 Prompt's for user to enter root after all configuration is completed
 ```
